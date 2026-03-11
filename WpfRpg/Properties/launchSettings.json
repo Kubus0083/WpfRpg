@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "WpfRpg": {
+      "commandName": "Project",
+      "commandLineArgs": "--GUI"
+    }
+  }
+}
